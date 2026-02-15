@@ -1,0 +1,10 @@
+{
+  "couple": {
+    "partner1": "Jane",
+    "partner2": "John"
+  },
+  "event": {
+    "date": "2026-06-15",
+    "venue": "Central Park"
+  }
+}
